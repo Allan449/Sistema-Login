@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso ao Sistema Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 🔐 TELA DE LOGIN MODERNA (SPLIT LAYOUT) -->
+    <div id="container-login" class="tela-split-login">
+        
+        <!-- Coluna da Esquerda: O Formulário -->
+        <div class="coluna-formulario">
+            <div class="wrapper-form">
+                <div class="logo-ficticia">⚡ TechFlow</div>
+                <h2>Boas-vindas de volta</h2>
+                <p class="subtitulo">Insira seus dados para acessar sua conta gerenciadora.</p>
+
+                <form id="form-login">
+                    <div class="campo-grupo">
+                        <label for="input-email">E-mail corporativo</label>
+                        <input type="email" id="input-email" placeholder="nome@empresa.com" required>
+                        <span id="erro-email" class="msg-erro oculto">Formato de e-mail inválido.</span>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="input-senha">Sua senha secreta</label>
+                        <div class="senha-wrapper">
+                            <input type="password" id="input-senha" placeholder="••••••••" required>
+                            <button type="button" id="btn-mostrar-senha" title="Mostrar/Esconder">👁️</button>
+                        </div>
+                        
+                        <!-- Barra de Força Minimalista -->
+                        <div id="barra-forca" class="barra-forca oculto">
+                            <div id="progresso-forca" class="progresso-forca"></div>
+                        </div>
+                        <span id="texto-forca" class="texto-forca oculto">Força: Baixa</span>
+                    </div>
+
+                    <button type="submit" class="btn-entrar">Entrar na Conta</button>
+                </form>
+                
+                <footer class="rodape-login">
+                    <p>© 2026 TechFlow Inc. Todos os direitos reservados.</p>
+                </footer>
+            </div>
+        </div>
+
+        <!-- Coluna da Direita: Imagem Moderna de Fundo -->
+        <div class="coluna-imagem">
+            <div class="overlay-texto-imagem">
+                <h3>Gerencie seus fluxos em tempo real</h3>
+                <p>Uma plataforma unificada com alta precisão e segurança de dados ponta a ponta.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 🖥️ CONTAINER DO DASHBOARD PRIVADO (TELA RESTRITA) -->
+    <div id="container-dashboard" class="box-dashboard oculto">
+        <header class="topo-dashboard">
+            <h2>Painel Administrativo</h2>
+            <button id="btn-logout" class="btn-logout">Sair 🚪</button>
+        </header>
+        <div class="conteudo-dashboard">
+            <p>Seu acesso foi validado com sucesso através de token temporário local.</p>
+            <div class="alerta-sucesso">🔒 Conexão Segura Estabelecida.</div>
+        </div>
+    </div>
+</body>
+</html>

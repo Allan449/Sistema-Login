@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    color: #1a1a1a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🏢 CONFIGURAÇÃO DO SPLIT LAYOUT (TELA CHEIA) */
+.tela-split-login {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr; /* Divide a tela: formulário menor, imagem maior */
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+}
+
+/* Coluna do Formulário */
+.coluna-formulario {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.wrapper-form {
+    width: 100%;
+    max-width: 360px; /* Mantém o formulário compacto e elegante */
+}
+
+.logo-ficticia {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #4f46e5;
+    margin-bottom: 40px;
+    letter-spacing: -0.5px;
+}
+
+.coluna-formulario h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+.subtitulo {
+    color: #6b7280;
+    font-size: 0.95rem;
+    margin-bottom: 32px;
+}
+
+/* Inputs Premium Modernos */
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #374151;
+}
+
+input {
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    outline: none;
+    background-color: #f9fafb;
+    transition: all 0.2s ease;
+    color: #111827;
+}
+
+input:focus {
+    border-color: #4f46e5;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.1);
+}
+
+/* Botão do Olho embutido */
+.senha-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+#btn-mostrar-senha {
+    position: absolute;
+    right: 14px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    color: #9ca3af;
+}
+
+/* Barra de Força Minimalista */
+.barra-forca {
+    width: 100%;
+    height: 4px;
+    background-color: #e5e7eb;
+    border-radius: 2px;
+    margin-top: 6px;
+    overflow: hidden;
+}
+.progresso-forca { height: 100%; width: 0%; transition: all 0.3s; }
+.texto-forca { font-size: 0.75rem; font-weight: bold; margin-top: 2px; }
+.msg-erro { color: #ef4444; font-size: 0.75rem; font-weight: 600; margin-top: 2px; }
+
+.btn-entrar {
+    width: 100%;
+    background-color: #111827; /* Botão escuro estilo premium */
+    color: #ffffff;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background 0.2s;
+}
+.btn-entrar:hover { background-color: #1f2937; }
+.rodape-login { margin-top: 50px; font-size: 0.75rem; color: #9ca3af; }
+
+/* 🖼️ COLUNA DA IMAGEM PREMIUM (Utiliza uma foto de tecnologia do Unsplash) */
+.coluna-imagem {
+    background-image: url('tela.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 60px;
+}
+
+/* Filtro escuro por cima da foto para dar leitura ao texto branco */
+.coluna-imagem::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.1) 100%);
+    z-index: 1;
+}
+
+.overlay-texto-imagem {
+    position: relative;
+    z-index: 2;
+    color: #ffffff;
+    max-width: 480px;
+}
+.overlay-texto-imagem h3 { font-size: 2rem; font-weight: 700; margin-bottom: 12px; letter-spacing: -0.5px; }
+.overlay-texto-imagem p { font-size: 1rem; opacity: 0.85; line-height: 1.5; }
+
+/* 🖥️ TELA DO DASHBOARD PRIVADO */
+.box-dashboard {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    width: 100%;
+    max-width: 550px;
+}
+.topo-dashboard { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e5e7eb; padding-bottom: 15px; margin-bottom: 20px; }
+.btn-logout { background-color: #f3f4f6; color: #111827; padding: 8px 14px; font-size: 0.85rem; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; }
+.btn-logout:hover { background-color: #e5e7eb; color: #dc2626; }
+.conteudo-dashboard p { color: #4b5563; font-size: 0.95rem; line-height: 1.5; margin-bottom: 15px; }
+.alerta-sucesso { background-color: #dcfce7; color: #15803d; padding: 12px; border-radius: 8px; font-weight: bold; font-size: 0.9rem; text-align: center; }
+
+/* 📱 RESPONSIVIDADE MOBILE: Remove a imagem em celulares para focar apenas no formulário */
+@media (max-width: 850px) {
+    .tela-split-login { grid-template-columns: 1fr; }
+    .coluna-imagem { display: none; }
+}
+
+.oculto { display: none !important; }
